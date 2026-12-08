@@ -1,0 +1,12 @@
+pl\plowucha\datacopilot\db\SchemaExtractor.class
+pl\plowucha\datacopilot\ui\ConsoleTableFormatter.class
+pl\plowucha\datacopilot\exception\UnsafeQueryException.class
+pl\plowucha\datacopilot\ai\LlmSqlGenerator.class
+pl\plowucha\datacopilot\Main.class
+pl\plowucha\datacopilot\security\SqlSecurityValidator$ExpressionSafetyVisitor.class
+pl\plowucha\datacopilot\ai\SmartFallbackSqlGenerator.class
+pl\plowucha\datacopilot\db\DatabaseManager.class
+pl\plowucha\datacopilot\security\SqlSecurityValidator.class
+pl\plowucha\datacopilot\security\SqlSecurityValidator$SelectSafetyVisitor.class
+pl\plowucha\datacopilot\model\QueryResult.class
+pl\plowucha\datacopilot\ai\SqlGeneratorStrategy.class

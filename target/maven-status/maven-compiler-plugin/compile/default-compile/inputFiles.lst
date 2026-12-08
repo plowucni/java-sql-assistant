@@ -1,0 +1,10 @@
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\ai\LlmSqlGenerator.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\ai\SmartFallbackSqlGenerator.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\ai\SqlGeneratorStrategy.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\db\DatabaseManager.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\db\SchemaExtractor.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\exception\UnsafeQueryException.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\Main.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\model\QueryResult.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\security\SqlSecurityValidator.java
+C:\Users\Nico\Desktop\Semestr 3\Programowanie III\Projekt\java-sql-assistant\src\main\java\pl\plowucha\datacopilot\ui\ConsoleTableFormatter.java
